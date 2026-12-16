@@ -1,4 +1,4 @@
-[https://github.com/a4ahad/claims-risk-analytics-sql/actions/workflows/ci.yml/badge.svg]
+https://github.com/a4ahad/claims-risk-analytics-sql/actions/workflows/ci.yml/badge.svg
 
 # Claims Risk & Reconciliation Analytics (DuckDB + SQL)
 
