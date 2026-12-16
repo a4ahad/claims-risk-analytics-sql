@@ -1,3 +1,5 @@
+[https://github.com/a4ahad/claims-risk-analytics-sql/actions/workflows/ci.yml/badge.svg]
+
 # Claims Risk & Reconciliation Analytics (DuckDB + SQL)
 
 A local analytics engineering project that simulates 25,250 health and dental insurance claims, runs a Bronze -> Silver -> Gold transformation in DuckDB, quarantines bad/duplicate records so every dollar reconciles back to source, and flags outlier providers and repeat-visit patterns using SQL window functions.
